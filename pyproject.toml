@@ -1,22 +1,18 @@
 [build-system]
-requires = ["scipy",
-            "setuptools>=61.0",
-            "graphviz",
-            "numpy",
-            "scikit-learn",
-            "matplotlib"]
+requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "spotriver"
-version = "0.4.4"
+version = "0.4.5"
 authors = [
   { name="T. Bartz-Beielstein", email="tbb@bartzundbartz.de" }
 ]
-description = "spotriver - Sequential Parameter Optimization Interface to River"
+description = "DEPRECATED: Superseded by spotoptim — Sequential Parameter Optimization Toolbox"
 readme = "README.md"
 requires-python = ">=3.10"
 classifiers = [
+  "Development Status :: 7 - Inactive",
   "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
@@ -46,7 +42,11 @@ dependencies = [
   "torchvision"
 ]
 [project.urls]
-"Homepage" = "https://www.spotseven.de"
+Successor = "https://pypi.org/project/spotoptim/"
+Documentation = "https://sequential-parameter-optimization.github.io/spotoptim-cookbook/"
+Homepage = "https://www.spotseven.de"
+Issues = "https://github.com/sequential-parameter-optimization/spotRiver/issues"
+Repository = "https://github.com/sequential-parameter-optimization/spotRiver"
 
 [tool.setuptools]
 # ...
@@ -55,6 +55,7 @@ dependencies = [
 include-package-data = true
 
 [tool.setuptools.packages.find]
+namespaces = true
 where = ["src"]
 
 [tool.black]
